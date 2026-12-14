@@ -1,0 +1,6 @@
+interface:
+  display_name: "整组工单实施"
+  short_description: "按依赖图推进多张工单，隔离并发写入，核对集成结果和最终交付"
+  default_prompt: "请用 $implement-spec 依据规格和现有工单推进整组实现，逐项核对依赖、集成测试和实际完成状态。"
+policy:
+  allow_implicit_invocation: true

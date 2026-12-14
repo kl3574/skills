@@ -1,0 +1,6 @@
+interface:
+  display_name: "上下文交接"
+  short_description: "生成带时间、证据位置和恢复步骤的精简交接文件，便于接续工作"
+  default_prompt: "请用 $handoff 把当前工作交给下一位执行者，写明已验证事实、未完成部分、授权和第一步复查。"
+policy:
+  allow_implicit_invocation: true

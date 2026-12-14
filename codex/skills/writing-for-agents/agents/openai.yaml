@@ -1,0 +1,6 @@
+interface:
+  display_name: "代理指令编写"
+  short_description: "为代理组织短指令、决策点和可核验证据，减少重复加载与错误触发"
+  default_prompt: "请用 $writing-for-agents 检查现有代理文档，按实际加载方式精简重复内容，修正触发和恢复规则并复验。"
+policy:
+  allow_implicit_invocation: true

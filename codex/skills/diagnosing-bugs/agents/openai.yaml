@@ -1,0 +1,6 @@
+interface:
+  display_name: "故障定位与回归"
+  short_description: "从最小失败案例出发，区分竞争解释，用原始触发条件验收修复"
+  default_prompt: "请用 $diagnosing-bugs 先复现当前故障并缩小触发条件，验证根因，再按授权修复并重跑原场景。"
+policy:
+  allow_implicit_invocation: true

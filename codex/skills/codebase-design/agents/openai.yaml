@@ -1,0 +1,6 @@
+interface:
+  display_name: "模块与接口设计"
+  short_description: "从调用方和测试出发，比较接口、依赖方向及具体改动会波及的范围"
+  default_prompt: "请用 $codebase-design 以一个真实调用场景和一次未来变更为例，比较模块边界与接口方案并提出建议。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码审查"
+  short_description: "按项目规范与需求两条线审查变更，定位可复现的回归及漏项"
+  default_prompt: "请用 $code-review 审查当前未提交改动，分开报告规范与需求问题，并给出可复现的例子。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "持续学习与练习"
+  short_description: "按学习目标安排短课、练习和复习，只记录有证据支持的掌握情况"
+  default_prompt: "请用 $teach 结合我的实际目标和已有学习记录，安排一节短课、一次独立练习和可验证的反馈。"
+policy:
+  allow_implicit_invocation: true

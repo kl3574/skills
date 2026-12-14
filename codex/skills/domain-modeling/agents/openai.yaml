@@ -1,0 +1,6 @@
+interface:
+  display_name: "领域建模"
+  short_description: "用具体反例区分业务术语和上下文，记录决定背后的取舍与理由"
+  default_prompt: "请用 $domain-modeling 梳理项目里意义混淆的术语和边界，结合代码、反例与现有 ADR 更新确认过的定义。"
+policy:
+  allow_implicit_invocation: true

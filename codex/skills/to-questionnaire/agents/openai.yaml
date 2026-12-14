@@ -1,0 +1,6 @@
+interface:
+  display_name: "起草问卷"
+  short_description: "把需要他人补充的材料整理为按重要性排序、可直接填写的问卷"
+  default_prompt: "请用 $to-questionnaire 为目标受访者起草一份能直接填写的问卷，覆盖我们尚缺的事实和决定。"
+policy:
+  allow_implicit_invocation: true

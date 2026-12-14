@@ -1,0 +1,6 @@
+interface:
+  display_name: "带记录的设计访谈"
+  short_description: "逐题推敲项目方案，随已确定的答案维护项目术语与架构决策记录"
+  default_prompt: "请用 $grill-with-docs 逐题审视项目设计，把已确认的术语与值得记录的决定写回现有项目文档。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "人工操作向导"
+  short_description: "把必须手动完成的操作做成可检查、可中止、可重复运行的 Bash 向导"
+  default_prompt: "请用 $wizard 根据当前项目提供一份交互式向导，仅保留需要我亲自完成的步骤，用合成数据验证。"
+policy:
+  allow_implicit_invocation: true

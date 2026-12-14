@@ -1,0 +1,6 @@
+interface:
+  display_name: "整理实现规格"
+  short_description: "把已确定的需求与测试边界写成规格，明确可验收行为和范围外事项"
+  default_prompt: "请用 $to-spec 依据已讨论的内容和项目事实整理一份实现规格，注明验收例子、未决事项与范围。"
+policy:
+  allow_implicit_invocation: true

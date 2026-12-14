@@ -1,0 +1,6 @@
+interface:
+  display_name: "配置项目协作规则"
+  short_description: "在项目现有规则中接入工单、分类标签和术语表，保留软链接与手写内容"
+  default_prompt: "请用 $setup-matt-pocock-skills 按当前仓库约定配置工单、标签和领域文档入口，保留已有规则并核验重复执行的结果。"
+policy:
+  allow_implicit_invocation: true

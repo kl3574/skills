@@ -1,0 +1,6 @@
+interface:
+  display_name: "Matt 技能导航"
+  short_description: "根据现有材料和交付目标选择 Matt 技能，说明下一步及完成条件"
+  default_prompt: "请用 $ask-matt 根据当前目标和已有材料，推荐最短的技能路径并说明从哪里开始。"
+policy:
+  allow_implicit_invocation: true

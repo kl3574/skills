@@ -1,0 +1,6 @@
+interface:
+  display_name: "换个说法"
+  short_description: "用项目用语和一个小例子重新解释上文，保留原来的选择与证据边界"
+  default_prompt: "请用 $wait-what 用一个具体例子重讲刚才的内容，告诉我现在进行到哪一步，以及哪些决定还没定。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "跨会话决策地图"
+  short_description: "为跨会话探索整理决策、依赖和证据，逐项消除阻塞并汇总到规格"
+  default_prompt: "请用 $wayfinder 从当前目标建立或接续决策地图，标出已决定和未明确的部分，推进下一项可处理的问题。"
+policy:
+  allow_implicit_invocation: true

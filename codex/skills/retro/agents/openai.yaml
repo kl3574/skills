@@ -1,0 +1,6 @@
+interface:
+  display_name: "编码会话复盘"
+  short_description: "根据一次会话的证据定位流程摩擦，优先提出能防止重犯的环境改进"
+  default_prompt: "请用 $retro 复盘本次会话，按影响列出有证据的改进建议，并为每项给出最小验证方法。"
+policy:
+  allow_implicit_invocation: true

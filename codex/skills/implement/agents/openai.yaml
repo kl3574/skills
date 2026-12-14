@@ -1,0 +1,6 @@
+interface:
+  display_name: "实现单项需求"
+  short_description: "对照工单和关联规格实现一项需求，验证行为并复查本次差异"
+  default_prompt: "请用 $implement 实现当前已明确的任务，核对关联规格、测试入口和工作区状态，修复并复验发现的问题。"
+policy:
+  allow_implicit_invocation: true

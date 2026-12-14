@@ -1,0 +1,6 @@
+interface:
+  display_name: "拆分实施工单"
+  short_description: "按可验证的行为拆分工单，标出依赖、首批可执行任务和验收条件"
+  default_prompt: "请用 $to-tickets 把这份规格拆为可独立验收的工单，检查阻塞关系和覆盖范围，指出可并行的部分。"
+policy:
+  allow_implicit_invocation: true

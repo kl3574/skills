@@ -1,0 +1,6 @@
+interface:
+  display_name: "架构改进评审"
+  short_description: "定位变更经常扩散或难以验证的模块，生成可离线阅读的架构对照报告"
+  default_prompt: "请用 $improve-codebase-architecture 从实际变更和测试证据找出最值得改进的架构边界，生成对照报告并建议优先次序。"
+policy:
+  allow_implicit_invocation: true
